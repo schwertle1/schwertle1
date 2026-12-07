@@ -41,18 +41,35 @@ Telegram botu. 48+ komut, renkli butonlar ve katmanlı yetki sistemi.
 
 # 🐥 Milena UNO — Tam Kurallı UNO Botu
 
-Telegram gruplarında tam kurallı UNO oynatan bot: klasik, hızlı, metin ve 1vs1
-modları; 2v2–5v5 takım oyunu, istatistikler ve rozetler.
+Telegram gruplarında tam kurallı UNO oynatan bot. Lobi, el açma, blöf çağırma ve
+ceza mekanikleri; takım modu, 1vs1 turnuva, istatistikler, rozetler, tanıtım/duyuru
+sistemi, Mini App arayüzü ve bakım modu. Komutların tamamı **5 dilde**: 🇹🇷 Türkçe,
+🇬🇧 English, 🇷🇺 Русский, 🇦🇿 Azərbaycan dili, 🇮🇷 فارسی — Telegram diline göre otomatik algılanır.
 
-- 🎮 Klasik, hızlı ve metin modları + 3/7/9 puanlık **1vs1** turnuva
-- 🔵🔴 **Takım modu (2v2–5v5):** takımını kendin seç, takımın tamamı elini bitirince kazan
-- 📊 `/profil` ve `/top [hafta|ay]` — galibiyet serisi, liderlik tablosu, 11 rozet
-- 🌐 Türkçe / İngilizce / Rusça, Telegram diline göre otomatik algılama
-- ⚙️ Grup ayarları, ⏳ +30 sn süre uzatma, renkli inline butonlar
+**Oyun**
+- 🎮 **4 mod:** Klasik (süresiz), Hızlı (süreli, ceza kartı) ve Metin (sticker yerine metin kart) + 3/7/9 puanlık **1vs1** turnuva
+- 🔵🔴 **Takım modu (2v2–5v5):** takımını lobide kendin seç; takımın tamamı elini bitirince kazan
+- ✋ **Tam UNO kuralları:** el açma, **blöf çağırma** (+2/+4 sorgusu), pas, sıra atlama, yön değiştirme, renk seçimi
+- ⏳ **+30 sn** tek seferlik süre uzatma ve anti-cheat kontrolleri
+- 💾 Açık oyunlar yeniden başlatmada kaldığı yerden devam eder
+
+**İstatistik ve topluluk**
+- 📊 `/profil` — oyun, galibiyet, kazanma oranı, kart sayısı, galibiyet serisi, 11 rozet
+- 🗓️ `/top [hafta|ay]` — haftalık/aylık grup liderlik tablosu
+- 💬 Profilde o gruba özel istatistikler
+- 📢 Tanıtım/duyuru sistemi ve yeni oyun bildirimleri
+- ⚙️ Grup ayarları: varsayılan mod, tur süresi, otomatik başlatma, 1vs1 hedefi
+
+**Yönetim**
+- 🌐 5 dil + her komutun dile özel eş anlamlıları (`/yeni`, `/katil`, `/pas` …)
+- 🖼️ **Mini App:** lobi durumu ve kart önizlemesi Telegram içinde
+- 🛠️ **Bakım modu:** `/bakim` ile tek komutta tüm komutlar kapanır; kullanıcıya tatlı bir not ve tahmini bitiş saati gösterilir, süre dolunca kendiliğinden kalkar
+- 🔐 Katmanlı yetki: sahip · global admin · grup yöneticisi
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram_Bot-26A5E4?logo=telegram&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-%2B%20Pony%20ORM-003B57?logo=sqlite&logoColor=white)
+![Babel](https://img.shields.io/badge/Babel-i18n-FA7343)
 
 **Durum:** Canlı
 **Bot / Demo:** [@unomilenabot](https://t.me/unomilenabot)
