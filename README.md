@@ -1,4 +1,11 @@
-# 🤖 Zera — Sınav Asistan Botu
+# 🧩 Telegram Botlarım
+
+Geliştirdiğim Telegram botları ve tanıtım kartları. Kaynak kodlar özel (private);
+talep üzerine paylaşılabilir.
+
+---
+
+## 🤖 Zera — Sınav Asistan Botu
 
 YKS, KPSS, MSÜ, DGS, ALES ve MEB-AGS'ye kalan süreyi saniye saniye takip eden
 Telegram botu ve Telegram Mini App.
@@ -19,7 +26,7 @@ Telegram botu ve Telegram Mini App.
 
 ---
 
-# 🐺 Asena — Telegram Etiketleme Botu
+## 🐺 Asena — Telegram Etiketleme Botu
 
 Gruplarda toplu etiketleme, moderasyon ve eğlence komutlarını tek botta toplayan
 Telegram botu. 48+ komut, renkli butonlar ve katmanlı yetki sistemi.
@@ -39,7 +46,7 @@ Telegram botu. 48+ komut, renkli butonlar ve katmanlı yetki sistemi.
 
 ---
 
-# 🐥 Milena UNO — Tam Kurallı UNO Botu
+## 🐥 Milena UNO — Tam Kurallı UNO Botu
 
 Telegram gruplarında tam kurallı UNO oynatan bot. Lobi, el açma, blöf çağırma ve
 ceza mekanikleri; takım modu, 1vs1 turnuva, istatistikler, rozetler, tanıtım/duyuru
@@ -77,7 +84,7 @@ sistemi, Mini App arayüzü ve bakım modu. Komutların tamamı **5 dilde**: �
 
 ---
 
-# 🤫 Fısıltı — Anonim Fısıltı Botu
+## 🤫 Fısıltı — Anonim Fısıltı Botu
 
 Gruplarda yalnızca hedefin açabileceği anonim fısıltılar gönderen Telegram botu.
 Gönderen kimliği gizlenir; mesaj inline modda seçilir ve gruba kart olarak düşer.
