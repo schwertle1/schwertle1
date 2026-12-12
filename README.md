@@ -74,3 +74,26 @@ sistemi, Mini App arayüzü ve bakım modu. Komutların tamamı **5 dilde**: �
 **Durum:** Canlı
 **Bot / Demo:** [@unomilenabot](https://t.me/unomilenabot)
 **Kaynak kodu:** Özel (private) · Talep üzerine paylaşılabilir
+
+---
+
+# 🤫 Fısıltı — Anonim Fısıltı Botu
+
+Gruplarda yalnızca hedefin açabileceği anonim fısıltılar gönderen Telegram botu.
+Gönderen kimliği gizlenir; mesaj inline modda seçilir ve gruba kart olarak düşer.
+
+- 🔒 **Anonim inline gönderim:** `@kullanici`, Telegram ID, `herkes` veya kayıtlı isimle hedefleme
+- 🏷️ **Son çare isim hedefi:** kayıtlı olmayan isimde kart oluşur, yalnızca adı eşleşen açabilir
+- 🖼️ **Medya fısıltılama:** foto, video, dosya, ses, animasyon ve sticker
+- ⏳ **Süreli mesajlar** (`30s`, `5m`, `1h`) + 24 saatlik otomatik veri temizliği
+- 💬 **Tek dokunuşla yanıt** ve aynı kişilere tekrar gönder; renkli butonlar
+- 🛡️ **Engelleme, spam koruması** ve log kanalına denetim kartları
+- 🗂️ **Kalıcı kayıtlar:** kullanıcı ve engel listesi korunur, fısıltı içeriği 24 saatte silinir
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_Bot-26A5E4?logo=telegram&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+
+**Durum:** Canlı
+**Bot / Demo:** [@Whsembot](https://t.me/Whsembot)
+**Kaynak kodu:** Özel (private) · Talep üzerine paylaşılabilir
