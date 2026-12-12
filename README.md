@@ -21,7 +21,7 @@ Telegram botu ve Telegram Mini App.
 ![Telegram](https://img.shields.io/badge/Telegram_Bot-26A5E4?logo=telegram&logoColor=white)
 
 **Durum:** Aktif geliştirme
-**Bot / Demo:** [@ykssurebot](https://t.me/ykssurebot) · [zerasayac.duckdns.org](https://zerasayac.duckdns.org) · Telegram Mini App
+**Bot / Demo:** [@ykssurebot](https://t.me/ykssurebot)
 **Kaynak kodu:** Özel (private) · Talep üzerine paylaşılabilir
 
 ---
